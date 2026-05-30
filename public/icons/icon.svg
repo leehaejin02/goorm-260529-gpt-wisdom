@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#0f1419"/>
+  <rect x="64" y="64" width="384" height="384" rx="48" fill="#1a2332" stroke="#60a5fa" stroke-width="8"/>
+  <path d="M140 180h232M140 256h180M140 332h200" stroke="#60a5fa" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="380" cy="140" r="36" fill="#34d399"/>
+  <text x="380" y="152" text-anchor="middle" fill="#0f1419" font-family="system-ui,sans-serif" font-size="28" font-weight="700">AI</text>
+</svg>

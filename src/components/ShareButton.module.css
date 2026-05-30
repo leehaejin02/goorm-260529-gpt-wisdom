@@ -1,0 +1,23 @@
+.button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.6875rem;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.button:hover {
+  color: var(--accent);
+}
+
+.button:active {
+  transform: scale(0.95);
+}

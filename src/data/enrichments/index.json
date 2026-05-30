@@ -1,0 +1,86 @@
+{
+  "turing-1950-imitation": {
+    "quoteId": "turing-1950-imitation",
+    "cachedAt": "2026-05-29T00:00:00.000Z",
+    "languages": {
+      "ko": {
+        "context": "1950년 앨런 튜링은 『Mind』지에 실은 논문에서 기계가 생각할 수 있는지를 철학적·실험적으로 물었습니다. 이 질문은 이후 튜링 테스트와 인공지능 연구의 출발점이 되었습니다.",
+        "modernInsight": "ChatGPT와 같은 대화형 AI는 튜링이 상상한 '기계의 사고'에 한 걸음 더 다가섰지만, 진정한 이해와 의식의 문제는 여전히 열려 있습니다.",
+        "summary": "AI의 역사는 '기계는 생각할 수 있는가?'라는 질문에서 시작되었다."
+      },
+      "en": {
+        "context": "In 1950, Alan Turing published a landmark paper in Mind asking whether machines can think. This deceptively simple question launched the imitation game and decades of AI research.",
+        "modernInsight": "Today's conversational AI systems pass many Turing-style tests, yet genuine understanding and consciousness remain among the deepest open questions in the field.",
+        "summary": "The history of AI begins with Turing's question: Can machines think?"
+      },
+      "ja": {
+        "context": "1950年、アラン・チューリングは『Mind』誌に「機械は思考できるか」という問いを投げかけました。この問いはチューリングテストとAI研究の出発点となりました。",
+        "modernInsight": "ChatGPTのような対話型AIはチューリングの想像を超える存在になりましたが、真の理解や意識の問題は未だ解かれていません。",
+        "summary": "AIの歴史は「機械は思考できるか」という問いから始まった。"
+      }
+    }
+  },
+  "turing-1950-imitation-game": {
+    "quoteId": "turing-1950-imitation-game",
+    "cachedAt": "2026-05-29T00:00:00.000Z",
+    "languages": {
+      "ko": {
+        "context": "1950년 튜링은 50년 후 컴퓨터가 '모방 게임(튜링 테스트)'을 충분히 잘 수행할 수 있을 것이라 예측했습니다. 이는 기계가 인간처럼 대화할 수 있는지를 검증하는 실험적 기준을 제시한 것입니다.",
+        "modernInsight": "ChatGPT와 Claude는 튜링이 예견한 '모방 게임'을 현실로 만들었습니다. 그러나 진정한 이해와 의식의 문제는 여전히 AI 철학의 핵심 과제입니다.",
+        "summary": "튜링은 AI가 인간을 '모방'할 수 있는 시대를 정확히 예견했다."
+      },
+      "en": {
+        "context": "In 1950, Turing predicted that within fifty years, computers could play the 'imitation game' so well that interrogators would struggle to distinguish machine from human. This defined an experimental benchmark for machine intelligence.",
+        "modernInsight": "ChatGPT and Claude have largely realized Turing's imitation game prediction, yet genuine understanding and consciousness remain open philosophical questions.",
+        "summary": "Turing accurately foresaw an era when AI could convincingly imitate human conversation."
+      },
+      "ja": {
+        "context": "1950年、チューリングは50年後にコンピュータが「模倣ゲーム（チューリングテスト）」を十分にうまく実行できると予測しました。",
+        "modernInsight": "ChatGPTやClaudeはチューリングが予言した模倣ゲームを現実にしましたが、真の理解や意識の問題は未だ解かれていません。",
+        "summary": "チューリングはAIが人間を「模倣」できる時代を正確に予見した。"
+      }
+    }
+  },
+  "vaswani-2017-attention": {
+    "quoteId": "vaswani-2017-attention",
+    "cachedAt": "2026-05-29T00:00:00.000Z",
+    "languages": {
+      "ko": {
+        "context": "2017년 Google 연구팀은 RNN 없이 어텐션 메커니즘만으로 번역 성능을 달성한 Transformer 논문을 발표했습니다. 'Attention is all you need'는 딥러닝 역사의 전환점이 되었습니다.",
+        "modernInsight": "GPT, BERT, Claude 등 현대 생성형 AI의 거의 모든 모델이 Transformer 아키텍처를 기반으로 합니다. 어텐션 하나가 AI 혁명을 이끌었습니다.",
+        "summary": "어텐션 메커니즘이 생성형 AI 시대의 기술적 토대가 되었다."
+      },
+      "en": {
+        "context": "In 2017, the Google Brain team introduced the Transformer, achieving state-of-the-art translation without recurrence. The title 'Attention Is All You Need' became iconic in deep learning history.",
+        "modernInsight": "Nearly every modern generative AI model—from GPT to Claude—builds on the Transformer architecture. A single mechanism reshaped the entire field.",
+        "summary": "The attention mechanism became the foundation of the generative AI era."
+      },
+      "ja": {
+        "context": "2017年、Googleの研究チームはRNNを使わずAttentionのみで翻訳性能を達成したTransformer論文を発表しました。「Attention is all you need」は深層学習史の転換点となりました。",
+        "modernInsight": "GPTやClaudeなど現代の生成AIのほぼすべてがTransformerアーキテクチャを基盤としています。",
+        "summary": "Attentionメカニズムが生成AI時代の技術的基盤となった。"
+      }
+    }
+  },
+  "hinton-2023-risks": {
+    "quoteId": "hinton-2023-risks",
+    "cachedAt": "2026-05-29T00:00:00.000Z",
+    "languages": {
+      "ko": {
+        "context": "딥러닝의 아버지로 불리는 힌튼은 2023년 Google을 떠나 AI 위험성에 대한 경고를 공개적으로 제기했습니다. 평생 AI 발전을 이끈 인물의 전환적 발언이었습니다.",
+        "modernInsight": "생성형 AI의 급속한 발전 속에서, 기술을 만든 선구자들조차 안전과 통제의 필요성을 강조하고 있습니다. PocketWisdom GPT도 이러한 통찰을 되새기는 도구입니다.",
+        "summary": "AI를 만든 사람들이 가장 먼저 그 위험을 경고하고 있다."
+      },
+      "en": {
+        "context": "Geoffrey Hinton, often called the godfather of deep learning, left Google in 2023 to speak openly about AI risks. His warning came from someone who spent decades building the technology.",
+        "modernInsight": "As generative AI accelerates, even its creators emphasize safety and control. Reflecting on their words helps us navigate this transformative era responsibly.",
+        "summary": "Those who built AI are now among the first to warn about its risks."
+      },
+      "ja": {
+        "context": "深層学習の父と呼ばれるヒントンは2023年、Googleを退社しAIのリスクについて公に警告しました。AI開発を牽引してきた人物の転換的な発言でした。",
+        "modernInsight": "生成AIの急速な進化の中で、技術を創った人々自身が安全と統制の必要性を訴えています。",
+        "summary": "AIを作った人々が、そのリスクを最初に警告している。"
+      }
+    }
+  }
+}
